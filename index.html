@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Combo de Apostilas GM Natal-RN | Impera Concursos</title>
+<meta name="description" content="Apostila teórica, 500 questões comentadas, 10 simulados, aulão de véspera e edital verticalizado para a Guarda Municipal de Natal-RN. De R$ 69,90 por R$ 39,90.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --y:#FCCA2B; --y2:#FFD84D; --ydark:#C99A10;
+    --bg:#0A0A0A; --bg2:#121212; --card:#171717; --line:#2A2A2A;
+    --w:#FFFFFF; --muted:#B5B5B5; --green:#25D366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--w);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+  .display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:1.02}
+  .hl{color:var(--y)}
+  .tag{display:inline-block;background:var(--y);color:#000;font-weight:900;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;border-radius:6px}
+
+  /* top bar */
+  .topbar{background:var(--y);color:#000;text-align:center;font-weight:800;font-size:13px;padding:9px 12px;letter-spacing:.3px}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:36px 0 64px;
+    background:radial-gradient(ellipse 60% 55% at 75% 55%, rgba(252,202,43,.28), transparent 70%),
+               radial-gradient(ellipse 80% 60% at 50% 0%, #1b1b1b, var(--bg) 70%)}
+  .logo{width:170px;margin:0 auto 34px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(40px,6.2vw,76px);margin:18px 0 18px}
+  .hero h1 .box{display:inline-block;background:var(--w);color:#000;padding:2px 14px 4px;border-radius:8px;margin-top:6px}
+  .hero p.sub{font-size:clamp(16px,1.6vw,19px);color:#DADADA;max-width:560px}
+  .hero p.sub b{color:var(--w)}
+  .mock{position:relative}
+  .mock img{width:100%;max-width:470px;margin:0 auto;border-radius:22px;
+    -webkit-mask-image:radial-gradient(ellipse 72% 78% at 50% 50%, #000 62%, transparent 100%);
+            mask-image:radial-gradient(ellipse 72% 78% at 50% 50%, #000 62%, transparent 100%)}
+  .price-box{margin-top:28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+  .old{color:var(--muted);font-size:15px}
+  .old s{color:#ff6b6b;font-weight:700}
+  .new{font-family:Anton,sans-serif;font-size:58px;line-height:1;color:var(--y)}
+  .new small{font-size:22px;vertical-align:top;margin-right:4px}
+  .new sup{font-size:26px}
+  .save{background:#1f1f1f;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700}
+  .save b{color:var(--y)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--y2),var(--y));color:#000;text-decoration:none;font-weight:900;font-size:18px;text-transform:uppercase;letter-spacing:.4px;padding:20px 34px;border-radius:12px;box-shadow:0 10px 30px rgba(252,202,43,.35), inset 0 -4px 0 rgba(0,0,0,.18);transition:transform .15s, box-shadow .15s;text-align:center}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(252,202,43,.5), inset 0 -4px 0 rgba(0,0,0,.18)}
+  .btn.pulse{animation:pulse 2.2s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(252,202,43,.35),0 0 0 0 rgba(252,202,43,.55), inset 0 -4px 0 rgba(0,0,0,.18)}60%{box-shadow:0 10px 30px rgba(252,202,43,.35),0 0 0 16px rgba(252,202,43,0), inset 0 -4px 0 rgba(0,0,0,.18)}}
+  .cta-row{margin-top:26px}
+  .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--muted)}
+  .trust span{display:flex;align-items:center;gap:6px}
+
+  /* sections */
+  section{padding:72px 0}
+  .alt{background:var(--bg2);border-top:1px solid #1c1c1c;border-bottom:1px solid #1c1c1c}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 44px}
+  .sec-head h2{font-size:clamp(32px,4.4vw,52px);margin:14px 0 12px}
+  .sec-head p{color:var(--muted);font-size:17px}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+  .stat{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--y);border-radius:14px;padding:20px 14px;text-align:center}
+  .stat .n{font-family:Anton,sans-serif;font-size:40px;color:var(--y);line-height:1}
+  .stat .l{font-size:13px;font-weight:700;margin-top:6px;color:#ddd}
+
+  /* items */
+  .items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative;transition:border-color .2s, transform .2s}
+  .item:hover{border-color:var(--y);transform:translateY(-3px)}
+  .item .ic{width:52px;height:52px;border-radius:12px;background:rgba(252,202,43,.12);display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+  .item h3{font-size:19px;font-weight:900;text-transform:uppercase;margin-bottom:8px}
+  .item p{color:var(--muted);font-size:15px}
+  .item .val{position:absolute;top:18px;right:18px;font-size:12px;color:var(--muted)}
+  .item .val s{color:#888}
+  .item.bonus{border-color:var(--y);background:linear-gradient(160deg,#211b06,#171717 60%)}
+  .item.bonus .badge{position:absolute;top:-12px;left:22px;background:var(--y);color:#000;font-size:11px;font-weight:900;padding:4px 10px;border-radius:999px;letter-spacing:1px}
+
+  /* pain/for whom */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .panel{border-radius:18px;padding:30px;border:1px solid var(--line);background:var(--card)}
+  .panel h3{font-family:Anton,sans-serif;font-weight:400;font-size:28px;text-transform:uppercase;margin-bottom:18px}
+  .panel ul{list-style:none;display:grid;gap:12px}
+  .panel li{display:flex;gap:12px;font-size:15.5px;color:#ddd}
+  .panel li .m{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900}
+  .bad .m{background:#3a1414;color:#ff6b6b}
+  .good{border-color:var(--y)}
+  .good .m{background:var(--y);color:#000}
+
+  /* testimonials */
+  .tests{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .test{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+  .stars{color:var(--y);letter-spacing:3px;font-size:16px}
+  .test p{font-size:15px;color:#e5e5e5;flex:1}
+  .who{display:flex;align-items:center;gap:12px}
+  .av{width:44px;height:44px;border-radius:50%;background:var(--y);color:#000;font-weight:900;display:grid;place-items:center}
+  .who b{display:block;font-size:14px}
+  .who span{font-size:12px;color:var(--muted)}
+  .ig{margin-top:30px;text-align:center;color:var(--muted);font-size:15px}
+  .ig a{color:var(--y);font-weight:800;text-decoration:none}
+
+  /* offer */
+  .offer{max-width:640px;margin:0 auto;background:linear-gradient(180deg,#1a1a1a,#111);border:2px solid var(--y);border-radius:22px;padding:34px 30px;text-align:center;box-shadow:0 30px 80px rgba(252,202,43,.12);position:relative}
+  .offer .ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);white-space:nowrap}
+  .offer img.badge-img{width:120px;margin:6px auto 12px;border-radius:12px}
+  .stack{list-style:none;text-align:left;margin:22px 0;border-top:1px dashed #333}
+  .stack li{display:flex;justify-content:space-between;gap:12px;padding:12px 2px;border-bottom:1px dashed #333;font-size:15px}
+  .stack li span:last-child{color:var(--muted);white-space:nowrap}
+  .stack li.tot{font-weight:800;font-size:16px}
+  .stack li.tot span:last-child{color:#ff6b6b;text-decoration:line-through}
+  .offer .new{font-size:84px}
+  .offer .new small{font-size:28px}
+  .offer .new sup{font-size:36px}
+  .offer .btn{width:100%;margin-top:20px;font-size:20px}
+  .pay{margin-top:14px;font-size:13px;color:var(--muted)}
+
+  /* guarantee */
+  .guar{display:flex;gap:30px;align-items:center;max-width:860px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+  .seal{flex:0 0 140px;height:140px;border-radius:50%;background:radial-gradient(circle,#2a2206,#000);border:4px solid var(--y);display:grid;place-items:center;text-align:center}
+  .seal .d{font-family:Anton,sans-serif;font-size:52px;color:var(--y);line-height:.9}
+  .seal .t{font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+  .guar h3{font-family:Anton,sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;margin-bottom:8px}
+  .guar p{color:var(--muted)}
+
+  /* faq */
+  .faq{max-width:800px;margin:0 auto;display:grid;gap:12px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+  details[open]{border-color:var(--y)}
+  summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--y);font-size:22px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+
+  /* final */
+  .final{text-align:center;background:radial-gradient(ellipse 60% 70% at 50% 100%, rgba(252,202,43,.2), transparent 70%)}
+  .final h2{font-size:clamp(34px,5vw,58px);margin-bottom:16px}
+  .final p{color:#ddd;max-width:620px;margin:0 auto 28px;font-size:17px}
+
+  footer{border-top:1px solid #1c1c1c;padding:34px 0;text-align:center;font-size:13px;color:#8a8a8a}
+  footer img{width:120px;margin:0 auto 14px}
+  footer .links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;font-weight:700;color:#ddd}
+  footer .links a{text-decoration:none}
+
+  /* sticky */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(10,10,10,.94);backdrop-filter:blur(8px);border-top:1px solid #2a2a2a;padding:12px 16px;display:flex;align-items:center;justify-content:center;gap:18px;transform:translateY(110%);transition:transform .3s}
+  .sticky.show{transform:none}
+  .sticky .p{line-height:1.1;white-space:nowrap}
+  .sticky .p s{color:#999;font-size:12px}
+  .sticky .p b{display:block;color:var(--y);font-family:Anton,sans-serif;font-size:26px;font-weight:400}
+  .sticky .btn{padding:14px 22px;font-size:15px}
+
+  .wa-float{position:fixed;right:18px;bottom:96px;z-index:51;width:56px;height:56px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .hero p.sub{margin:0 auto}
+    .price-box,.trust{justify-content:center}
+    .mock{order:-1}
+    .mock img{max-width:230px}
+    .logo{width:130px;margin-bottom:18px}
+    .hero{padding-top:22px}
+    .sticky .btn{width:auto;flex:1}
+    .sticky .p b{font-size:22px}
+    .stats{grid-template-columns:repeat(2,1fr);margin-top:0}
+    .items,.tests{grid-template-columns:1fr}
+    .two{grid-template-columns:1fr}
+    .guar{flex-direction:column;text-align:center}
+    .btn{width:100%}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ==========================================================
+     LINK DE VENDA (Hotmart) — todos os botões usam .js-checkout
+     ========================================================== -->
+
+<div class="topbar">🔥 OFERTA ESPECIAL: de <s>R$ 69,90</s> por R$ 39,90</div>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="Impera Concursos">
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Super combo de apostila</span>
+        <h1 class="display">Sua farda da <span class="hl">Guarda Municipal</span> começa aqui<br><span class="box">GM Natal-RN</span></h1>
+        <p class="sub">Tudo o que você precisa para estudar <b>do jeito certo</b> e chegar na prova confiante: <b>teoria completa, 500 questões comentadas, 10 simulados, aulão de véspera e edital verticalizado</b> — num único combo.</p>
+
+        <div class="price-box">
+          <div>
+            <div class="old">De <s>R$ 69,90</s> por apenas</div>
+            <div class="new"><small>R$</small>39<sup>,90</sup></div>
+          </div>
+          <div class="save">Você economiza <b>R$ 30,00</b><br>Acesso digital imediato</div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn pulse js-checkout" href="#">Quero meu combo agora →</a>
+          <div class="trust">
+            <span>🔒 Compra 100% segura</span>
+            <span>⚡ Acesso imediato</span>
+            <span>🛡️ Garantia de 7 dias</span>
+          </div>
+        </div>
+      </div>
+      <div class="mock">
+        <img src="img/mockup.jpg" alt="Apostila Guarda Municipal Natal-RN no tablet e no celular">
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="n">500</div><div class="l">Questões comentadas</div></div>
+    <div class="stat"><div class="n">10</div><div class="l">Simulados comentados</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Focado no edital GM Natal</div></div>
+    <div class="stat"><div class="n">24h</div><div class="l">Acesso pelo celular, tablet ou PC</div></div>
+  </div>
+</div>
+
+<!-- O QUE VEM NO COMBO -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">O que você recebe</span>
+      <h2 class="display">5 materiais. <span class="hl">1 objetivo:</span> sua aprovação.</h2>
+      <p>Um método completo: você aprende a teoria, treina com questões, se testa com simulados e revisa na véspera.</p>
+    </div>
+    <div class="items">
+      <div class="item">
+        <div class="ic">📘</div>
+        <h3>Apostila Teórica</h3>
+        <p>Conteúdo completo e direto ao ponto, organizado conforme o edital da Guarda Municipal de Natal-RN. Sem enrolação.</p>
+      </div>
+      <div class="item">
+        <div class="ic">✅</div>
+        <h3>500 Questões Comentadas</h3>
+        <p>Treine com questões no estilo da banca e entenda o porquê de cada alternativa. É aqui que o conteúdo fixa.</p>
+      </div>
+      <div class="item">
+        <div class="ic">⏱️</div>
+        <h3>10 Simulados Comentados</h3>
+        <p>Simule o dia da prova, controle o tempo e descubra seus pontos fracos antes que eles te custem a vaga.</p>
+      </div>
+      <div class="item bonus">
+        <span class="badge">BÔNUS</span>
+        <div class="ic">🎥</div>
+        <h3>Aulão de Véspera Online</h3>
+        <p>Revisão estratégica dos pontos que mais caem, para você entrar na sala de prova com tudo fresco na memória.</p>
+      </div>
+      <div class="item bonus">
+        <span class="badge">BÔNUS</span>
+        <div class="ic">📋</div>
+        <h3>Edital Verticalizado</h3>
+        <p>Controle o que já estudou e o que falta, tópico por tópico. Organização é o que separa quem estuda de quem passa.</p>
+      </div>
+      <div class="item">
+        <div class="ic">📱</div>
+        <h3>Estude onde quiser</h3>
+        <p>Material digital para celular, tablet ou computador. Estude no ônibus, no intervalo do trabalho ou em casa.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px">
+      <a class="btn js-checkout" href="#">Garantir por R$ 39,90 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Seja sincero com você</span>
+      <h2 class="display">Esse combo é <span class="hl">pra você</span> se…</h2>
+    </div>
+    <div class="two">
+      <div class="panel bad">
+        <h3>Hoje você…</h3>
+        <ul>
+          <li><span class="m">✕</span>Não sabe por onde começar a estudar para a GM Natal</li>
+          <li><span class="m">✕</span>Perde tempo procurando PDF solto e videoaula aleatória</li>
+          <li><span class="m">✕</span>Lê a teoria, mas trava na hora de resolver questão</li>
+          <li><span class="m">✕</span>Tem pouco tempo e precisa estudar só o que cai</li>
+        </ul>
+      </div>
+      <div class="panel good">
+        <h3>Com o combo Impera…</h3>
+        <ul>
+          <li><span class="m">✓</span>Segue um material organizado pelo edital, do início ao fim</li>
+          <li><span class="m">✓</span>Tem teoria, questões e simulados num lugar só</li>
+          <li><span class="m">✓</span>Entende cada questão com comentário explicativo</li>
+          <li><span class="m">✓</span>Chega na prova revisado com o aulão de véspera</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL
+     ATENÇÃO: substitua os 3 depoimentos abaixo por relatos REAIS de alunos
+     (texto, nome e cidade). Prints de WhatsApp/Instagram também funcionam:
+     troque o <p> por <img src="img/print1.jpg">. -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Quem estuda com a Impera</span>
+      <h2 class="display">O que nossos <span class="hl">alunos</span> dizem</h2>
+      <p>Concurseiros de todo o RN já estudam com os materiais da Impera Concursos.</p>
+    </div>
+    <div class="tests">
+      <div class="test">
+        <div class="stars">★★★★★</div>
+        <p>“[Depoimento real do aluno 1 — ex.: o que achou das questões comentadas.]”</p>
+        <div class="who"><div class="av">A</div><div><b>[Nome do aluno]</b><span>[Cidade] — RN</span></div></div>
+      </div>
+      <div class="test">
+        <div class="stars">★★★★★</div>
+        <p>“[Depoimento real do aluno 2 — ex.: como os simulados ajudaram.]”</p>
+        <div class="who"><div class="av">B</div><div><b>[Nome do aluno]</b><span>[Cidade] — RN</span></div></div>
+      </div>
+      <div class="test">
+        <div class="stars">★★★★★</div>
+        <p>“[Depoimento real do aluno 3 — ex.: resultado na prova ou aprovação.]”</p>
+        <div class="who"><div class="av">C</div><div><b>[Nome do aluno]</b><span>[Cidade] — RN</span></div></div>
+      </div>
+    </div>
+    <div class="ig">Veja mais resultados no Instagram: <a href="https://instagram.com/imperaconcursos" target="_blank" rel="noopener">@imperaconcursos</a></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="alt" id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <span class="tag ribbon">Oferta especial por tempo limitado</span>
+      <h2 class="display" style="font-size:clamp(30px,4vw,42px);margin-top:10px">Super Combo <span class="hl">GM Natal-RN</span></h2>
+      <ul class="stack">
+        <li><span>📘 Apostila Teórica completa</span><span>✓ incluso</span></li>
+        <li><span>✅ Apostila com 500 Questões Comentadas</span><span>✓ incluso</span></li>
+        <li><span>⏱️ 10 Simulados Comentados</span><span>✓ incluso</span></li>
+        <li><span>🎥 Aulão de Véspera Online</span><span>✓ bônus</span></li>
+        <li><span>📋 Edital Verticalizado</span><span>✓ bônus</span></li>
+        <li class="tot"><span>Valor normal</span><span>R$ 69,90</span></li>
+      </ul>
+      <div class="old">Hoje, por apenas</div>
+      <div class="new"><small>R$</small>39<sup>,90</sup></div>
+      <div class="pay">pagamento único · Pix, cartão ou boleto</div>
+      <a class="btn pulse js-checkout" href="#">Quero aproveitar a oferta →</a>
+      <div class="trust" style="justify-content:center">
+        <span>🔒 Pagamento seguro via Hotmart</span>
+        <span>⚡ Acesso imediato no e-mail</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section>
+  <div class="wrap">
+    <div class="guar">
+      <div class="seal"><div><div class="d">7</div><div class="t">dias de<br>garantia</div></div></div>
+      <div>
+        <h3>Risco <span class="hl">zero</span> para você</h3>
+        <p>Acesse o material, estude, resolva as questões. Se em até 7 dias você achar que o combo não é pra você, é só pedir o reembolso pela própria Hotmart e devolvemos 100% do seu dinheiro. Sem perguntas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Dúvidas</span>
+      <h2 class="display">Perguntas <span class="hl">frequentes</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento você recebe no seu e-mail o acesso ao combo pela Hotmart. No Pix e no cartão a liberação é praticamente imediata.</p></details>
+      <details><summary>O material é atualizado para o concurso da GM Natal-RN?</summary><p>Sim. O combo foi montado especificamente para a Guarda Municipal de Natal-RN, com conteúdo organizado pelo edital e edital verticalizado para você acompanhar seus estudos.</p></details>
+      <details><summary>Consigo estudar pelo celular?</summary><p>Sim. O material é digital e pode ser acessado no celular, tablet ou computador, quando e onde você quiser.</p></details>
+      <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito e boleto, tudo pelo ambiente seguro da Hotmart.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não ficar satisfeito, solicita o reembolso direto pela Hotmart e recebe 100% do valor de volta.</p></details>
+      <details><summary>Prefiro a versão impressa. Tem?</summary><p>Tem sim! Fale com a gente no WhatsApp <a href="https://wa.me/5584999013320" target="_blank" rel="noopener" style="color:var(--y)">(84) 99901-3320</a> para saber valores e envio.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <span class="tag">Última chamada</span>
+    <h2 class="display" style="margin-top:16px">Enquanto você pensa, <span class="hl">outro candidato</span> já está estudando.</h2>
+    <p>Por menos de R$ 40 você tem tudo o que precisa para disputar sua vaga na Guarda Municipal de Natal com preparo de verdade.</p>
+    <a class="btn pulse js-checkout" href="#">Sim, quero meu combo por R$ 39,90 →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="Impera Concursos">
+    <div class="links">
+      <a href="https://instagram.com/imperaconcursos" target="_blank" rel="noopener">📷 @imperaconcursos</a>
+      <a href="https://wa.me/5584999013320" target="_blank" rel="noopener">💬 (84) 99901-3320</a>
+    </div>
+    <div>© Impera Concursos — Todos os direitos reservados.<br>Material preparatório independente, sem vínculo com a Prefeitura de Natal ou a banca organizadora.</div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="p"><s>R$ 69,90</s><b>R$ 39,90</b></div>
+  <a class="btn js-checkout" href="#">Quero o combo →</a>
+</div>
+
+<a class="wa-float" href="https://wa.me/5584999013320?text=Ol%C3%A1!%20Tenho%20d%C3%BAvidas%20sobre%20o%20combo%20GM%20Natal-RN" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+  // Link de venda da Hotmart (troque aqui se mudar)
+  var CHECKOUT_URL = "https://go.hotmart.com/Q109011610U?dp=1";
+
+  // repassa UTMs/parâmetros do anúncio para o checkout (rastreamento)
+  (function(){
+    var url = new URL(CHECKOUT_URL);
+    new URLSearchParams(location.search).forEach(function(v,k){ if(!url.searchParams.has(k)) url.searchParams.set(k,v); });
+    document.querySelectorAll('.js-checkout').forEach(function(a){ a.href = url.toString(); });
+  })();
+
+  // barra fixa aparece depois do hero
+  var sticky = document.getElementById('sticky');
+  window.addEventListener('scroll', function(){
+    sticky.classList.toggle('show', window.scrollY > window.innerHeight * 0.8);
+  }, {passive:true});
+</script>
+</body>
+</html>
